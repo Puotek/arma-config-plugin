@@ -12,7 +12,7 @@
 
 [puotek:discord]: https://discord.com/users/291967371646599169
 
-[puotek:steam:workshop]: https://steamcommunity.com/id/puotekpl/myworkshopfiles/?appid=107410&numperpage=30
+[puotek:steam:workshop]: https://steamcommunity.com/profiles/76561198085193045/myworkshopfiles/?appid=107410&numperpage=30
 
 <!--suppress HtmlDeprecatedAttribute -->
 <div align="center">
